@@ -1,0 +1,1003 @@
+[
+  {
+    "time": "2026-12-22 15:20:32",
+    "repo": "local_repo",
+    "cmd": "git config user.name DFmoneky",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:20:32",
+    "repo": "local_repo",
+    "cmd": "git config user.email 42608915+DFmonkey@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:20:47",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:20:47",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "c5842e97ccfbd54020faf3ed4cc7f35d85ed74e5\trefs/heads/branch1\n7db1da18ab04ec288009bdb4d0a70dab5fd327bc\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 15:20:51",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "c5842e97ccfbd54020faf3ed4cc7f35d85ed74e5\trefs/heads/branch1\n7db1da18ab04ec288009bdb4d0a70dab5fd327bc\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 15:21:44",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": false,
+    "msg": "remote: Permission to AI-dalhobag8/remote_repo.git denied to DFmonkey.\nfatal: unable to access 'https://github.com/AI-dalhobag8/remote_repo/': The requested URL returned error: 403"
+  },
+  {
+    "time": "2026-12-22 15:21:58",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "c5842e97ccfbd54020faf3ed4cc7f35d85ed74e5\trefs/heads/branch1\n7db1da18ab04ec288009bdb4d0a70dab5fd327bc\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 15:22:14",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:22:14",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:22:16",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:22:20",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n * [new branch]      test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 15:22:43",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit main",
+    "ok": true,
+    "msg": "Updating 189e3b1..ab211b9\nFast-forward\n testtest | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 testtest"
+  },
+  {
+    "time": "2026-12-22 15:22:51",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:22:51",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit test_branch1",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-22 15:23:17",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/DFmonkey/remote_repo/pull/new/main        \nremote: \nTo https://github.com/DFmonkey/remote_repo\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-22 15:24:31",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 15:24:35",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:26:13",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 15:26:43",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:27:05",
+    "repo": "local_repo",
+    "cmd": "git branch -d test_branch2",
+    "ok": false,
+    "msg": "warning: not deleting branch 'test_branch2' that is not yet merged to\n         'refs/remotes/origin/test_branch2', even though it is merged to HEAD\nerror: the branch 'test_branch2' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D test_branch2'\nhint: Disable this me"
+  },
+  {
+    "time": "2026-12-22 15:43:40",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch'"
+  },
+  {
+    "time": "2026-12-22 15:43:43",
+    "repo": "local_repo",
+    "cmd": "git branch -d test_branch1",
+    "ok": true,
+    "msg": "Deleted branch test_branch1 (was 04b610b)."
+  },
+  {
+    "time": "2026-12-22 15:43:45",
+    "repo": "local_repo",
+    "cmd": "git branch -d test_branch2",
+    "ok": false,
+    "msg": "warning: not deleting branch 'test_branch2' that is not yet merged to\n         'refs/remotes/origin/test_branch2', even though it is merged to HEAD\nerror: the branch 'test_branch2' is not fully merged\nhint: If you are sure you want to delete it, run 'git branch -D test_branch2'\nhint: Disable this me"
+  },
+  {
+    "time": "2026-12-22 15:43:50",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:43:55",
+    "repo": "local_repo",
+    "cmd": "git switch branch",
+    "ok": true,
+    "msg": "Switched to branch 'branch'"
+  },
+  {
+    "time": "2026-12-22 15:44:33",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit main",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-22 15:44:36",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:44:38",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit branch",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-22 15:44:58",
+    "repo": "local_repo",
+    "cmd": "git switch branch",
+    "ok": true,
+    "msg": "Switched to branch 'branch'"
+  },
+  {
+    "time": "2026-12-22 15:45:00",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:45:11",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:45:13",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:45:15",
+    "repo": "local_repo",
+    "cmd": "git switch branch",
+    "ok": true,
+    "msg": "Switched to branch 'branch'"
+  },
+  {
+    "time": "2026-12-22 15:45:25",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:45:29",
+    "repo": "local_repo",
+    "cmd": "git switch branch",
+    "ok": true,
+    "msg": "Switched to branch 'branch'"
+  },
+  {
+    "time": "2026-12-22 15:45:36",
+    "repo": "local_repo",
+    "cmd": "git push -u origin branch",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'branch' on GitHub by visiting:        \nremote:      https://github.com/DFmonkey/remote_repo/pull/new/branch        \nremote: \nTo https://github.com/DFmonkey/remote_repo\n * [new branch]      branch -> branch"
+  },
+  {
+    "time": "2026-12-22 15:45:42",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:45:45",
+    "repo": "local_repo",
+    "cmd": "git switch branch",
+    "ok": true,
+    "msg": "Switched to branch 'branch'"
+  },
+  {
+    "time": "2026-12-22 15:45:51",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin branch",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n * branch            branch     -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 15:45:55",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:45:56",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 15:46:04",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   189e3b1..ab211b9  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:08:24",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin test_branch2",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n * branch            test_branch2 -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:08:34",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 16:08:37",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:11:24",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/DFmonkey/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo'..."
+  },
+  {
+    "time": "2026-12-22 16:11:24",
+    "repo": "teammate_repo",
+    "cmd": "git config user.name teammate",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:24",
+    "repo": "teammate_repo",
+    "cmd": "git config user.email teammate@example.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:24",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:25",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:25",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:11:25",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at ab211b9 새 파일 추가 (11111)"
+  },
+  {
+    "time": "2026-12-22 16:11:25",
+    "repo": "teammate_repo",
+    "cmd": "git add -- WC1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:25",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : WC1 수정",
+    "ok": false,
+    "msg": "On branch test_branch2\nYour branch is up to date with 'origin/test_branch2'.\n\nnothing to commit, working tree clean"
+  },
+  {
+    "time": "2026-12-22 16:11:32",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:32",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:32",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:11:32",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at ab211b9 새 파일 추가 (11111)"
+  },
+  {
+    "time": "2026-12-22 16:11:32",
+    "repo": "teammate_repo",
+    "cmd": "git add -- WC1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:11:32",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : WC1 수정",
+    "ok": true,
+    "msg": "[test_branch2 8f9218b] 팀원 : WC1 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:11:34",
+    "repo": "teammate_repo",
+    "cmd": "git push origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   ab211b9..8f9218b  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:24:15",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:24:16",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:24:16",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:24:16",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at 8f9218b 팀원 : WC1 수정"
+  },
+  {
+    "time": "2026-12-22 16:24:16",
+    "repo": "teammate_repo",
+    "cmd": "git add -- WC1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:24:16",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : WC1 수정",
+    "ok": false,
+    "msg": "On branch test_branch2\nYour branch is up to date with 'origin/test_branch2'.\n\nnothing to commit, working tree clean"
+  },
+  {
+    "time": "2026-12-22 16:24:42",
+    "repo": "local_repo",
+    "cmd": "git add -- .gitignore asd",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:24:42",
+    "repo": "local_repo",
+    "cmd": "git commit -m chore: 3단 Git Agent 기본 제외 목록 추가",
+    "ok": true,
+    "msg": "[test_branch2 c5e81e9] chore: 3단 Git Agent 기본 제외 목록 추가\n 2 files changed, 8 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 asd"
+  },
+  {
+    "time": "2026-12-22 16:24:46",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": false,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n ! [rejected]        test_branch2 -> test_branch2 (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/DFmonkey/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If y"
+  },
+  {
+    "time": "2026-12-22 16:25:15",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin test_branch2",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n * branch            test_branch2 -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:25:21",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   8f9218b..d235d43  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:26:47",
+    "repo": "local_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:26:47",
+    "repo": "local_repo",
+    "cmd": "git commit -m readme",
+    "ok": true,
+    "msg": "[test_branch2 a38337b] readme\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 Readme.md"
+  },
+  {
+    "time": "2026-12-22 16:27:00",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   d235d43..a38337b  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:27:08",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:27:09",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n   8f9218b..a38337b  test_branch2 -> origin/test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:27:09",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:27:09",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at a38337b readme"
+  },
+  {
+    "time": "2026-12-22 16:27:09",
+    "repo": "teammate_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:27:09",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : Readme.md 수정",
+    "ok": true,
+    "msg": "[test_branch2 3b576b5] 팀원 : Readme.md 수정\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:27:11",
+    "repo": "teammate_repo",
+    "cmd": "git push origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   a38337b..3b576b5  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:28:31",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin test_branch2",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n * branch            test_branch2 -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:32:41",
+    "repo": "local_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:32:41",
+    "repo": "local_repo",
+    "cmd": "git commit -m 3번작업자 나",
+    "ok": true,
+    "msg": "[test_branch2 21f5772] 3번작업자 나\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:32:50",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   3b576b5..21f5772  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:33:19",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin test_branch2",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n * branch            test_branch2 -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:35:49",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:50",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n   3b576b5..21f5772  test_branch2 -> origin/test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:35:50",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:35:50",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at 21f5772 3번작업자 나"
+  },
+  {
+    "time": "2026-12-22 16:35:50",
+    "repo": "teammate_repo",
+    "cmd": "git add -- .gitignore",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:50",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : .gitignore 수정",
+    "ok": true,
+    "msg": "[test_branch2 ea56adf] 팀원 : .gitignore 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:35:51",
+    "repo": "teammate_repo",
+    "cmd": "git push origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   21f5772..ea56adf  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:36:00",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:00",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:00",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:36:00",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at ea56adf 팀원 : .gitignore 수정"
+  },
+  {
+    "time": "2026-12-22 16:36:00",
+    "repo": "teammate_repo",
+    "cmd": "git add -- .gitignore",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:00",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : .gitignore 수정",
+    "ok": true,
+    "msg": "[test_branch2 edd14b0] 팀원 : .gitignore 수정\n 1 file changed, 2 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:36:02",
+    "repo": "teammate_repo",
+    "cmd": "git push origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   ea56adf..edd14b0  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:36:06",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:07",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:07",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:36:07",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at edd14b0 팀원 : .gitignore 수정"
+  },
+  {
+    "time": "2026-12-22 16:36:07",
+    "repo": "teammate_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:07",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : Readme.md 수정",
+    "ok": true,
+    "msg": "[test_branch2 e636ded] 팀원 : Readme.md 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:36:09",
+    "repo": "teammate_repo",
+    "cmd": "git push origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   edd14b0..e636ded  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:36:34",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:35",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:35",
+    "repo": "teammate_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Already on 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 16:36:35",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/test_branch2",
+    "ok": true,
+    "msg": "HEAD is now at e636ded 팀원 : Readme.md 수정"
+  },
+  {
+    "time": "2026-12-22 16:36:35",
+    "repo": "teammate_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:35",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : Readme.md 수정",
+    "ok": true,
+    "msg": "[test_branch2 deea6e7] 팀원 : Readme.md 수정\n 1 file changed, 7 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:36:37",
+    "repo": "teammate_repo",
+    "cmd": "git push origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   e636ded..deea6e7  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:37:03",
+    "repo": "local_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:37:03",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] Readme.md 수정 (2026-12-22 16:37:03)",
+    "ok": true,
+    "msg": "[test_branch2 f10346f] [agent] Readme.md 수정 (2026-12-22 16:37:03)\n 1 file changed, 4 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:37:05",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": false,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n ! [rejected]        test_branch2 -> test_branch2 (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/DFmonkey/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If y"
+  },
+  {
+    "time": "2026-12-22 16:37:20",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": false,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n ! [rejected]        test_branch2 -> test_branch2 (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/DFmonkey/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If y"
+  },
+  {
+    "time": "2026-12-22 16:37:21",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin test_branch2",
+    "ok": false,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n * branch            test_branch2 -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:37:44",
+    "repo": "local_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:37:55",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[test_branch2 89254a4] Merge branch 'test_branch2' of https://github.com/DFmonkey/remote_repo into test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:38:53",
+    "repo": "local_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:38:54",
+    "repo": "local_repo",
+    "cmd": "git commit -m Readme.md 내용 정리 및 문자 수정",
+    "ok": true,
+    "msg": "[test_branch2 b657d23] Readme.md 내용 정리 및 문자 수정\n 1 file changed, 4 insertions(+), 9 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:38:59",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   deea6e7..b657d23  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 16:49:54",
+    "repo": "local_repo",
+    "cmd": "git add -- Readme.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:49:54",
+    "repo": "local_repo",
+    "cmd": "git commit -m Readme.md 내용 수정 반영",
+    "ok": true,
+    "msg": "[test_branch2 a00c5f2] Readme.md 내용 수정 반영\n 1 file changed, 46 insertions(+), 4 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:49:56",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   b657d23..a00c5f2  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 17:05:42",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/PSO01/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:05:42",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "6db8cdc4c623702dc71364da681253e804b77dfb\trefs/heads/branch1\ne6a5ba51d88abe6d4610a1abb81118bba27309cf\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:05:48",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "6db8cdc4c623702dc71364da681253e804b77dfb\trefs/heads/branch1\ne6a5ba51d88abe6d4610a1abb81118bba27309cf\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:30:22",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "6db8cdc4c623702dc71364da681253e804b77dfb\trefs/heads/branch1\ne6a5ba51d88abe6d4610a1abb81118bba27309cf\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:30:23",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:30:23",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/branch\nab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/main\na00c5f2c8be1b28ee938093895ead86d0171730e\trefs/heads/test_branch2"
+  },
+  {
+    "time": "2026-12-22 17:30:25",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/branch\nab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/main\na00c5f2c8be1b28ee938093895ead86d0171730e\trefs/heads/test_branch2"
+  },
+  {
+    "time": "2026-12-22 17:35:20",
+    "repo": "local_repo",
+    "cmd": "git add -- WC1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:35:20",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] WC1 수정 (2026-12-22 17:35:20)",
+    "ok": true,
+    "msg": "[test_branch2 e840a69] [agent] WC1 수정 (2026-12-22 17:35:20)\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 17:35:25",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "To https://github.com/DFmonkey/remote_repo\n   a00c5f2..e840a69  test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 17:35:32",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin test_branch2",
+    "ok": true,
+    "msg": "From https://github.com/DFmonkey/remote_repo\n * branch            test_branch2 -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-23 10:38:13",
+    "repo": "local_repo",
+    "cmd": "git switch branch",
+    "ok": true,
+    "msg": "Switched to branch 'branch'"
+  },
+  {
+    "time": "2026-12-23 15:51:09",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/DFmonkey/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:51:09",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:51:11",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  }
+]
