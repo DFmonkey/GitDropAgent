@@ -36,7 +36,7 @@ def main() -> None:
     y = x * 2
     assert y.device == device
     print(f"Tensor check   : OK (allocated on {y.device}, sum={y.sum().item():.1f})")
-
+##
 
 if __name__ == "__main__":
     main()
