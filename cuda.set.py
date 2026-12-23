@@ -15,7 +15,7 @@ def main() -> None:
     if not cuda_available:
         print("CUDA 장치를 사용할 수 없습니다. 드라이버, PyTorch CUDA 빌드, 또는 환경 변수를 확인하세요.")
         return
-
+#device
     device_count = torch.cuda.device_count()
     current_idx = torch.cuda.current_device()
     print(f"Device count   : {device_count}")
